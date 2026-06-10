@@ -14,18 +14,18 @@ Highlights of this project:
 - A/B firmware and root filesystem updates with factory fallback, via RAUC and a TF-A BL2 fallback walk, with no out-of-tree patches.
 - Nix and flakes for reproducible host tooling, plus hermetic full-image and SDK builds.
 
-Hardware and driver functionality is limited to what is supported in upstream Linux, U-Boot, TF-A, and OP-TEE. If this matches your priorities, start with the [Setup](Setup) page.
+Hardware and driver functionality is limited to what is supported in upstream Linux, U-Boot, TF-A, and OP-TEE. If this matches your priorities, start with the [Setup](1.-Setup) page.
 
 ## Pages
 
-- [Setup](Setup): Prerequisites, Nix environment, build commands, incremental targets, and hermetic builds.
-- [Hardware](Hardware): SoC, RAM, flash, console, memory map, and SPI-NAND partition layout.
-- [Boot Chain](Boot-Chain): Boot sequence, device tree, and NAND parameters with OTP fuse details.
-- [Flashing](Flashing): DFU flashing via STM32CubeProgrammer and BOOT pin settings.
-- [Build Variants](Build-Variants): Release and debug build variants, host toolchain sharing, and configuration fragments.
-- [CI](CI): GitHub Actions workflows, running locally with act, and caching.
-- [Parent Integration](Parent-Integration): Submodule usage, mkProject parameters, updating, and drift detection.
-- [Differences](Differences): Comparison with vendor and community configurations.
+- [Setup](1.-Setup): Prerequisites, Nix environment, build commands, incremental targets, and hermetic builds.
+- [Hardware](2.-Hardware): SoC, RAM, flash, console, memory map, and SPI-NAND partition layout.
+- [Boot Chain](3.-Boot-Chain): Boot sequence, device tree, and NAND parameters with OTP fuse details.
+- [Flashing](4.-Flashing): DFU flashing via STM32CubeProgrammer and BOOT pin settings.
+- [Build Variants](5.-Build-Variants): Release and debug build variants, host toolchain sharing, and configuration fragments.
+- [CI](6.-CI): GitHub Actions workflows, running locally with act, and caching.
+- [Parent Integration](7.-Parent-Integration): Submodule usage, mkProject parameters, updating, and drift detection.
+- [Differences](8.-Differences): Comparison with vendor and community configurations.
 
 ## Contributing
 
