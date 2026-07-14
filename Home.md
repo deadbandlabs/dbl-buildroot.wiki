@@ -22,9 +22,9 @@ Hardware and driver functionality is limited to what is supported in upstream Li
 - [Hardware](2.-Hardware): SoC, RAM, flash, console, memory map, and SPI-NAND partition layout.
 - [Boot Chain](3.-Boot-Chain): Boot sequence, device tree, and NAND parameters with OTP fuse details.
 - [Flashing](4.-Flashing): DFU flashing via STM32CubeProgrammer and BOOT pin settings.
-- [Build Variants](5.-Build-Variants): Release and debug build variants, host toolchain sharing, and configuration fragments.
+- [Build Variants](5.-Build-Variants): Release and debug build variants, external toolchain SDK, and configuration fragments.
 - [CI](6.-CI): GitHub Actions workflows, running locally with act, and caching.
-- [Parent Integration](7.-Parent-Integration): Submodule usage, mkProject parameters, updating, and drift detection.
+- [Parent Integration](7.-Parent-Integration): Submodule usage, mkProject parameters, Nix-built rootfs overlays, updating, and drift detection.
 - [Differences](8.-Differences): Comparison with vendor and community configurations.
 
 ## Contributing
