@@ -16,6 +16,8 @@ Highlights of this project:
 
 Hardware and driver functionality is limited to what is supported in upstream Linux, U-Boot, TF-A, and OP-TEE. If this matches your priorities, start with the [Setup](1.-Setup) page.
 
+The primary target is USB gadget devices: OTG in peripheral mode, a USB host port, SD, and UART console. Ethernet, audio, display, and camera are not enabled at this time, but dbl-buildroot may be a good starting point for applications that need them.
+
 ## Pages
 
 - [Setup](1.-Setup): Prerequisites, Nix environment, build commands, incremental targets, and hermetic builds.
@@ -24,7 +26,7 @@ Hardware and driver functionality is limited to what is supported in upstream Li
 - [Flashing](4.-Flashing): DFU flashing via STM32CubeProgrammer and BOOT pin settings.
 - [Build Variants](5.-Build-Variants): Release and debug build variants, external toolchain SDK, and configuration fragments.
 - [CI](6.-CI): GitHub Actions workflows, running locally with act, and caching.
-- [Parent Integration](7.-Parent-Integration): Submodule usage, mkProject parameters, Nix-built rootfs overlays, updating, and drift detection.
+- [Parent Integration](7.-Parent-Integration): Submodule usage, mkProject parameters, parent device tree, Nix-built rootfs overlays, updating, and drift detection.
 - [Differences](8.-Differences): Comparison with vendor and community configurations.
 
 ## Contributing
